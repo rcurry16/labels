@@ -1,0 +1,35 @@
+{
+  "name": "labels",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Print 50x30 mm labels on a NiimBot B1 from the Mac terminal",
+  "keywords": [
+    "niimbot",
+    "niimbot-b1",
+    "label-printer",
+    "thermal-printer",
+    "bluetooth",
+    "macos",
+    "cli"
+  ],
+  "homepage": "https://github.com/rcurry16/labels#readme",
+  "bugs": "https://github.com/rcurry16/labels/issues",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rcurry16/labels.git"
+  },
+  "license": "MIT",
+  "author": "Ryan Curry",
+  "os": [
+    "darwin"
+  ],
+  "engines": {
+    "node": ">=20.9"
+  },
+  "scripts": {
+    "test": "./check.sh"
+  },
+  "dependencies": {
+    "@mmote/niimblue-node": "1.4.1"
+  }
+}

@@ -1,0 +1,9 @@
+node_modules/
+out/
+notes/
+settings.json
+.claude/settings.local.json
+.cache/
+.ruff_cache/
+__pycache__/
+.DS_Store
